@@ -1,0 +1,127 @@
+html, body {
+    margin: 0;
+}
+body {
+    background-color: #f1f1f1;
+    display: flex;
+    justify-content: center;
+}
+
+.wrapper {
+    width: 1200px;
+    display: flex;
+    margin: 0 auto;
+    background-color: aquamarine;
+}
+
+.main {
+    display: flex;
+    flex-flow: column;
+    width: 85%;
+}
+
+.menu {
+    width: 15%;
+    background-color: #006494;
+    padding: 10px 20px 0px;
+    -webkit-box-shadow: 14px 3px 7px -5px rgba(0,0,0,0.58); 
+    box-shadow: 14px 3px 7px -5px rgba(0,0,0,0.58);
+    -webkit-border-radius: 15px 15px 15px 15px;
+    -moz-border-radius: 15px 15px 15px 15px;
+    border-radius: 15px 15px 15px 15px;
+}
+
+.menu a {
+    font-size: 22px;
+    padding: 14px 20px;
+    color: #E8F1F2;
+    text-decoration: none;
+    border-radius: 8px;
+    display: inline-block
+}
+
+.header {
+    background-color: rgb(5, 108, 108);
+    min-height: 150px;
+}
+
+.content {
+    background-color: #E8F1F2;
+    min-height: 300px;
+    padding: 20px;
+}
+
+fieldset {
+    margin: 15px 0;
+    border-radius: 10px;
+    border-color: gray;
+}
+
+.tabela {
+    width: 60%;
+    border-collapse: collapse;
+    border: 1px solid #999;
+}
+
+.tabela th,
+.tabela td {
+    border: 1px solid #999;
+    padding: 12px;
+    text-align: center;
+}
+
+.tabela th {
+    font-weight: bold;
+    background-color: #f0f0f0;
+}
+
+.tabela td:first-child {
+    text-align: left;
+    padding-left: 15px;
+}
+
+form {
+    margin-top: 20px;
+}
+
+label {
+    display: block;
+    margin-top: 10px;
+    font-weight: bold;
+}
+
+input, textarea {
+    width: 40%;
+    padding: 8px;
+    margin-top: 5px;
+    border-radius: 5px;
+    border: 1px solid #ccc;
+}
+
+.botoes {
+    margin-top: 15px;
+}
+
+button:hover {
+    background-color: #2980b9;
+}
+
+.footer {
+    background-color: #13293D;
+    min-height: 150px;;
+}
+
+.social-media {
+    color: white;
+    text-align: center;
+}
+
+.social-icon img {
+    width: 30px;
+    border-radius: 5px;
+}
+
+.footer-bottom {
+    color: white;
+    text-align: center;
+}

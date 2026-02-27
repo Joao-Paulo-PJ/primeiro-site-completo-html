@@ -1,0 +1,117 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>NeuroMente</title>
+    <link rel="stylesheet" href="base.css">
+</head>
+<body>
+    <div class="wrapper">
+        <div class="menu">
+            <!-- Aqui vai o menu -->
+             <ul>
+                <li><a href="index.html">Home</a></li>
+                <li><a href="about.html">Sobre a clínica</a></li>
+                <li><a href="#">Horários de atendimento</a></li>
+                <li><a href="contact.html">Contato</a></li>
+             </ul>
+        </div>
+
+        <div class="main">
+            <div class="header">
+                <img src="images/3.png" alt="Estamos prontos para cuidar de você." width="100%" height="350">
+                <!-- Aqui vai o header -->
+            </div>
+
+            <div class="content">
+                <h2>Horário de Atendimento</h2>
+                <p>Segunda a Sexta: 08h às 19h</p>
+                <p>Sábados: 08h às 14h</p>
+                <p>Feriados: Fechado</p>
+                
+
+                <h2>Nossos Serviços</h2>
+                <p>
+                    Nossa clínica oferece atendimento especializado em neurologia e psiquiatria,
+                    com foco no diagnóstico, tratamento e acompanhamento da saúde neurológica e mental.
+                    Realizamos consultas médicas completas, avaliação clínica individualizada e
+                    acompanhamento contínuo para promover qualidade de vida e bem-estar aos pacientes.
+                </p>
+
+                <h2>Tabela de Preços</h2>
+
+                <table class="tabela" summary="Tabela Horário de Atendimentos" align="center">
+                    <thead>
+                    <tr>
+                        <th>Serviço</th>
+                        <th>Segunda a Sexta</th>
+                        <th>Sábados</th>
+                    </tr>
+                    </thead>
+                    <tbody>
+                        <tr>
+                            <td>Consulta Neurologista</td>
+                            <td>R$ 250,00</td>
+                            <td>R$ 300,00</td>
+                        </tr>
+                        <tr>
+                            <td>Consulta Psiquiatra</td>
+                            <td>R$ 280,00</td>
+                            <td>R$ 330,00</td>
+                        </tr>
+
+                        <tr>
+                            <td>Avaliação Neurológica Completa</td>
+                            <td>R$ 400,00</td>
+                            <td>R$ 450,00</td>
+                        </tr>
+
+                        <tr>
+                            <td>acompanhamento Psiquiátrico</td>
+                            <td>R$ 220,00</td>
+                            <td>R$ 260,00</td>
+                        </tr>
+                    </tbody>
+                </table>
+                <form method="get">
+                    <fieldset>
+                        <legend><h2>Solicitar Serviço</h2></legend>
+
+                        <label>Serviço:</label>
+                        <select name="servico" id="servico" required>
+                            <option value="">— selecione —</option>
+                            <option value="consulta_neurologista">Consulta Neurologista</option>
+                            <option value="consulta_psiquiatra">Consulta Psiquiatra</option>
+                            <option value="avaliacao_neurologica">Avaliação Neurológica Completa</option>
+                            <option value="acompanhamento_psiquiatrico">Acompanhamento Psiquiátrico</option>
+                        </select>
+
+                        <br><br>
+                        <button type="submit">Enviar</button>
+                        <button type="reset">Limpar</button>
+                    </fieldset>
+                </form>
+                
+                <!-- Aqui vai o conteúdo -->
+            </div>
+
+            <div class="footer">
+                <div class="footer-content">
+                    <div class="social-media">
+                        <h4>Siga-nos nas redes sociais:</h4>
+                        <a href="#" class="social-icon"><img src="images/facebook.png" alt="facebook"></a>
+                        <a href="#" class="social-icon"><img src="images/Instagram_icon.png" alt="Instagram"></a>
+                        <a href="#" class ="social-icon"><img src="images/LinkedIn_icon.png" alt="Linkedin"></a>
+                    </div>
+                </div>
+
+                <div class="footer-bottom">
+                    <p>&copy; 2026 - Clínica NeuroMente. Todos os direitos reservados.</p>
+                </div>
+                <!-- Aqui vai o rodapé -->
+            </div>
+        </div>
+    </div>
+</body>
+</html>
